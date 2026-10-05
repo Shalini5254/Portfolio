@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shalini Thambutuku – ML Engineer & Full Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2F5F9;--card:#FFFFFF;--ink:#14202E;--mute:#52627A;--line:#D5DDE8;--a:#0E7C86;--b:#E4572E;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1722;--card:#17222F;--ink:#E8EEF5;--mute:#9AABC0;--line:#2A394B;--a:#4FC3CC;--b:#FF8A65}}
+:root[data-theme="dark"]{--bg:#0F1722;--card:#17222F;--ink:#E8EEF5;--mute:#9AABC0;--line:#2A394B;--a:#4FC3CC;--b:#FF8A65}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif}
+h1,h2,h3,.sans{font-family:"Bricolage Grotesque",system-ui,sans-serif}
+main{max-width:920px;margin:0 auto;padding:0 20px 60px}
+a{color:var(--a)}a:focus-visible,button:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:18px 0;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:500}
+nav a{color:var(--mute);text-decoration:none}nav a:hover{color:var(--ink)}
+.hero{padding:36px 0 28px}
+.hero h1{font-size:clamp(2.6rem,9vw,5.2rem);line-height:.98;margin:0 0 18px;font-weight:800;letter-spacing:-.03em}
+.hero p{max-width:60ch;color:var(--mute);margin:0 0 22px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:700;padding:10px 18px;border-radius:8px;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.p{background:var(--ink);color:var(--bg)}
+section{padding:34px 0;border-top:1px solid var(--line)}
+h2{font-size:1.8rem;margin:0 0 18px;letter-spacing:-.01em}
+.score{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:26px}
+.big{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:clamp(4rem,14vw,7rem);line-height:1;color:var(--b)}
+.big small{font-size:1.6rem;color:var(--mute);font-weight:500}
+.score p{margin:6px 0 0;color:var(--mute)}
+.bars{margin-top:22px;display:grid;gap:12px}
+.row{display:grid;grid-template-columns:170px 1fr 40px;gap:12px;align-items:center;font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:500;font-size:.95rem}
+.track{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.fill{height:100%;background:var(--a);border-radius:6px;width:0;transition:width 1s ease}
+.row b{text-align:right}
+.grow{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.box h3{margin:0 0 8px;font-size:1.05rem}
+.box ul{margin:0;padding-left:18px;color:var(--mute);font-size:.95rem}
+.proj{display:grid;gap:16px}
+.item{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--a);border-radius:10px;padding:18px 20px}
+.item h3{margin:0;font-size:1.25rem}
+.meta{font-family:"Bricolage Grotesque",system-ui,sans-serif;color:var(--mute);font-size:.9rem;margin:2px 0 8px}
+.item p{margin:0 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:.8rem;border:1px solid var(--line);border-radius:20px;padding:2px 10px;color:var(--mute)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.skills .box ul{list-style:none;padding:0}
+.stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:10px}
+.stats div{font-family:"Bricolage Grotesque",system-ui,sans-serif;color:var(--mute);font-size:.9rem}
+.stats b{display:block;font-size:2rem;color:var(--ink);line-height:1.1}
+footer{color:var(--mute);font-size:.9rem;padding-top:20px;border-top:1px solid var(--line)}
+@media(max-width:640px){.score{grid-template-columns:1fr}.row{grid-template-columns:120px 1fr 34px;font-size:.85rem}.grow{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#rating">Strength rating</a><a href="#projects">Projects</a><a href="#experience">Internships</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+
+<header class="hero">
+<h1>Shalini Thambutuku</h1>
+<p>Computer Science (AI) student at Madanapalle Institute of Technology and Science with a 9.28 CGPA. I build machine learning tools and full stack web apps, and I'm looking for an ML engineering role where I can ship practical, data-driven products.</p>
+<div class="btns"><a class="btn p" href="mailto:shalini5254t@gmail.com">Email me</a><a class="btn" href="https://github.com/Shalini5254">GitHub</a><a class="btn" href="https://linkedin.com/in/shalini-t-3388152ba">LinkedIn</a></div>
+<div class="stats"><div><b>9.28</b>CGPA</div><div><b>2</b>Internships</div><div><b>100</b>Day LeetCode streak</div><div><b>Top 2%</b>NPTEL IoT</div></div>
+</header>
+
+<section id="rating">
+<h2>How strong is this profile?</h2>
+<div class="score">
+<div class="big">7.4<small>/10</small></div>
+<div><strong class="sans">Strong for a pre-final-year fresher.</strong><p>Excellent academics, two relevant internships, and a rare mix of ML and full stack skills. The gap to a 9 is depth: measurable project results, public deployments and stronger algorithm practice.</p></div>
+</div>
+<div class="bars" id="bars"></div>
+<div class="grow">
+<div class="box"><h3>What stands out</h3><ul><li>CGPA of 9.28 is well above most campus cut-offs</li><li>Oracle Generative AI Professional certification is current and in demand</li><li>Both ML and web internships, so you can own a feature end to end</li><li>A visible habit of consistency (LeetCode streak, NPTEL rank)</li></ul></div>
+<div class="box"><h3>How to reach 9/10</h3><ul><li>Add numbers to projects: accuracy, users, dataset size, load time</li><li>Deploy Auto Data Analyzer and ARTConnect with live links</li><li>Build one end-to-end ML project (training, API, deployment)</li><li>Move from a 100-day streak to a rating or problem count</li><li>List Python, scikit-learn and pandas under Skills; they only appear in projects now</li></ul></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="proj">
+<article class="item"><h3>Auto Data Analyzer</h3><div class="meta">Machine Learning / Data Analyst Developer · Jun – Aug 2025</div>
+<p>An interactive Streamlit app where you upload a dataset and get automatic preprocessing, exploratory analysis, correlation views and suggestions for which ML models to try.</p>
+<div class="tags"><span>Python</span><span>Streamlit</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>Scikit-learn</span></div></article>
+<article class="item"><h3>ARTConnect</h3><div class="meta">Full Stack Web Developer</div>
+<p>A responsive online art marketplace that connects artists with art lovers. Built with reusable React components for browsing, discovering and showcasing artwork.</p>
+<div class="tags"><span>React.js</span><span>Vite</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div></article>
+</div>
+</section>
+
+<section id="experience">
+<h2>Internships</h2>
+<div class="proj">
+<article class="item"><h3>Artificial Intelligence Intern, Placemantra Pvt. Ltd.</h3>
+<p>Worked on data preprocessing, exploratory analysis, model development and evaluation, applying machine learning to practical AI-driven solutions.</p>
+<div class="tags"><span>Python</span><span>Machine Learning</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span></div></article>
+<article class="item"><h3>Full Stack Developer Intern, StudyOwl</h3>
+<p>Built and improved web application features across frontend and backend, including responsive interfaces, REST API integration and database management.</p>
+<div class="tags"><span>React.js</span><span>Node.js</span><span>MongoDB</span><span>REST API</span><span>HTML/CSS/JS</span></div></article>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills and credentials</h2>
+<div class="skills">
+<div class="box"><h3>Languages</h3><ul><li>Java</li><li>JavaScript</li><li>Python</li><li>HTML, CSS</li></ul></div>
+<div class="box"><h3>Frameworks</h3><ul><li>Spring, Spring Boot</li><li>React.js</li><li>Scikit-learn, Pandas, NumPy</li></ul></div>
+<div class="box"><h3>Data and tools</h3><ul><li>SQL, MySQL, MongoDB</li><li>IntelliJ IDEA, Eclipse, VS Code</li><li>Postman</li></ul></div>
+<div class="box"><h3>Certifications</h3><ul><li>Oracle Cloud Infrastructure Generative AI Professional</li><li>Oracle Java Programming</li></ul></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Let's talk</h2>
+<p>I'm open to ML engineer roles, internships and collaborations. The fastest way to reach me is email.</p>
+<div class="btns"><a class="btn p" href="mailto:shalini5254t@gmail.com">shalini5254t@gmail.com</a><a class="btn" href="https://github.com/Shalini5254">github.com/Shalini5254</a><a class="btn" href="https://linkedin.com/in/shalini-t-3388152ba">LinkedIn</a></div>
+</section>
+<footer>Based in Andhra Pradesh, India · B.Tech CSE (AI), 2023 – 2027</footer>
+</main>
+<script>
+var d=[["Academics",9.3],["Full stack web",7.5],["ML and AI",7.2],["Internship exposure",7.0],["Cloud and certifications",7.0],["Project depth",6.3],["DSA and problem solving",6.3]];
+var c=document.getElementById("bars");
+d.forEach(function(x){var r=document.createElement("div");r.className="row";r.innerHTML='<span>'+x[0]+'</span><div class="track"><div class="fill" data-w="'+x[1]*10+'"></div></div><b>'+x[1]+'</b>';c.appendChild(r)});
+requestAnimationFrame(function(){setTimeout(function(){document.querySelectorAll(".fill").forEach(function(f){f.style.width=f.dataset.w+"%"})},100)});
+</script>
+</body>
+</html>
